@@ -1,0 +1,101 @@
+.profile-photo-container {
+    width: 120px;
+    height: 120px;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 1.8rem;
+}
+
+.profile-title {
+    font-size: 1.2rem;
+}
+
+.profile-company {
+    font-size: 1rem;
+}
+
+.profile-presentation {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.website-link {
+    color: #0d6efd;
+    transition: color 0.2s;
+}
+
+.website-link:hover {
+    color: #0a58ca;
+}
+
+.email-link {
+    color: #0d6efd;
+    transition: color 0.2s;
+}
+
+.email-link:hover {
+    color: #0a58ca;
+}
+
+.whatsapp-btn:hover {
+    background-color: #198754;
+    color: white;
+}
+
+.facebook-btn:hover {
+    background-color: #3b5998;
+    color: white;
+}
+
+.telegram-btn:hover {
+    background-color: #0088cc;
+    color: white;
+}
+
+.twitter-btn:hover {
+    background-color: #000000;
+    color: white;
+}
+
+.linkedin-btn:hover {
+    background-color: #0077b5;
+    color: white;
+}
+
+.cv-file:hover, 
+.portfolio-file:hover, 
+.presentation-file:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.contact-phone1:hover,
+.contact-phone2:hover {
+    color: #0a58ca;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .profile-name {
+        font-size: 1.5rem;
+    }
+    
+    .profile-title {
+        font-size: 1.1rem;
+    }
+    
+    .profile-presentation {
+        font-size: 1rem;
+    }
+}
